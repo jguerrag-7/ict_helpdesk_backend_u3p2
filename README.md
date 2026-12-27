@@ -1,6 +1,6 @@
-# J&G Mesa de Ayuda TI · Backend · Práctica U3-P2
+# J&G Mesa de Ayuda TI · Backend · Práctica U3-P1
 
-Proyecto base de la práctica U3-P2.
+Proyecto base de la práctica U3-P1.
 
 ## Requisitos
 
