@@ -13,7 +13,7 @@ PASSWORD = "Clave-Segura#2026"
 class AccountFactoryMixin:
     """Crea cuentas de prueba para cada rol."""
 
-    BASE_MENU = ["dashboard", "categories"]
+    BASE_MENU = ["dashboard", "tickets", "categories"]
 
     def create_account(self, role, email):
         return User.objects.create_user(
